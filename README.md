@@ -1,17 +1,23 @@
 # Judul Website: Website Roadmap Web Developer
 
-### Website
+<p>
+  <img src="src\images\Website-Roadmap-Web-Developer.webp" alt="Website Roadmap Web Developer" width="100%">
+</p>
 
-<p align="center">
-  <img src="src/images/Mockups Website.jpg" alt="Mockups Website" width="900">
+<p>
+  <a href="https://myatech-roadmap-web.vercel.app/">
+  Klik Link Website</a> 
 </p>
 
 ## Teknologi yang digunakan
 
-1. Figma
-2. HTML
-3. Tailwind
-4. JavaScript
+| Technology   | Description                                 |
+| ------------ | ------------------------------------------- |
+| Figma        | Tools untuk Design Website                  |
+| HTML5        | Struktur dan semantic markup website        |
+| Tailwind CSS | Utility-first CSS framework untuk styling   |
+| JavaScript   | Bahasa pemrograman untuk interaktivitas     |
+| GSAP         | Library untuk animasi dan interaksi website |
 
 ## Cara Menjalankan Project Myatech.id
 
@@ -35,7 +41,7 @@ Jika menggunakan Visual Studio Code:
 2. Cari Live Server
 3. Install extension tersebut
 
-<p align="center">
+<p>
   <img src="src/images/Extension_Live_Server.png" alt="Hero Section" width="900">
 </p>
 
@@ -49,7 +55,7 @@ Ketik ini di terminal VsCode:
 npm run dev
 ```
 
-<p align="center">
+<p>
   <img src="src/images/localhost.png" alt="Hero Section" width="900">
 </p>
 
